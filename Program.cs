@@ -4,11 +4,7 @@
 // File: Program.cs
 // =====================================================================
 
-using System;
 using System.Diagnostics;
-using System.Linq;
-using System.Threading;
-using System.Threading.Tasks;
 using PROG6212_ICE2_ST10465060;
 
 //  1. LAZY INITIALISATION OF CLAIM DATA
